@@ -1,0 +1,7 @@
+mobile/node_modules/
+mobile/www/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/signing/
+.DS_Store
